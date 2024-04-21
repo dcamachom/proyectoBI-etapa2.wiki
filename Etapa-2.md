@@ -1,0 +1,1 @@
+[Entregables etapa 2](https://github.com/dcamachom/proyectoBI-etapa2/wiki/Entregables-etapa-2)
